@@ -15,7 +15,7 @@ int main(){
             continue;
         }
         if(!(liczba>0 && liczba<=100)){
-            printf("Liczba poza zakaresem\n");
+            printf("Liczba poza zakresem\n");
             continue;
         }
         ilosc_prob++;
